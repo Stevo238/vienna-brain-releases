@@ -1,6 +1,6 @@
 {
-    "version":  "1.5.1",
-    "url":  "https://github.com/Stevo238/vienna-brain-releases/releases/download/v1.5.1/ViennaBrain.exe",
-    "sha256":  "4501f8e3c08bcc35b5f26532bba77fb281b8b2bd947369bac97202730f88a5d0",
-    "notes":  "The retired Gmail MCP app is no longer in the app list."
+    "version":  "1.6.0",
+    "url":  "https://github.com/Stevo238/vienna-brain-releases/releases/download/v1.6.0/ViennaBrain.exe",
+    "sha256":  "2eff71eede785f5fc3e5d8840a02e72b1a8078407c0941c66168e59c57b9111b",
+    "notes":  "Notes saved at the same moment are all kept; a standing rule saved from a chat is marked NOT CONFIRMED until Stephen says yes; more kinds of passwords are blanked in logs."
 }
