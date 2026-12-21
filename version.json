@@ -1,6 +1,6 @@
 {
-    "version":  "1.6.0",
-    "url":  "https://github.com/Stevo238/vienna-brain-releases/releases/download/v1.6.0/ViennaBrain.exe",
-    "sha256":  "2eff71eede785f5fc3e5d8840a02e72b1a8078407c0941c66168e59c57b9111b",
+    "version":  "1.6.1",
+    "url":  "https://github.com/Stevo238/vienna-brain-releases/releases/download/v1.6.1/ViennaBrain.exe",
+    "sha256":  "9d9d6ad4b5e33379d7a7ec7b9da1f102de0c47095232259e25767151f0784201",
     "notes":  "Notes saved at the same moment are all kept; a standing rule saved from a chat is marked NOT CONFIRMED until Stephen says yes; more kinds of passwords are blanked in logs."
 }
