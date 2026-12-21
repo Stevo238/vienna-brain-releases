@@ -1,6 +1,6 @@
 {
-    "version":  "1.5.0",
-    "url":  "https://github.com/Stevo238/vienna-brain-releases/releases/download/v1.5.0/ViennaBrain.exe",
-    "sha256":  "0c9c65eecea5b972975f4b78a1dead2d5d2e55174b4d79713ed4ca490a6a1e05",
-    "notes":  "Reloading: Claude in the app can now see the recipes, what the shelf can make, the bench, finished lots and ladders, and start a batch when asked."
+    "version":  "1.5.1",
+    "url":  "https://github.com/Stevo238/vienna-brain-releases/releases/download/v1.5.1/ViennaBrain.exe",
+    "sha256":  "4501f8e3c08bcc35b5f26532bba77fb281b8b2bd947369bac97202730f88a5d0",
+    "notes":  "The retired Gmail MCP app is no longer in the app list."
 }
