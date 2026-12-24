@@ -1,6 +1,6 @@
 {
-    "version":  "1.6.1",
-    "url":  "https://github.com/Stevo238/vienna-brain-releases/releases/download/v1.6.1/ViennaBrain.exe",
-    "sha256":  "9d9d6ad4b5e33379d7a7ec7b9da1f102de0c47095232259e25767151f0784201",
-    "notes":  "Notes saved at the same moment are all kept; a standing rule saved from a chat is marked NOT CONFIRMED until Stephen says yes; more kinds of passwords are blanked in logs."
+    "version":  "1.7.0",
+    "url":  "https://github.com/Stevo238/vienna-brain-releases/releases/download/v1.7.0/ViennaBrain.exe",
+    "sha256":  "dd95964cd0aff25ab0dad4b239c863e3a9cecf959a4508b6db9471003e8852cb",
+    "notes":  "Claude can read 804 Books from a chat: statements, ledger, balances, bank, assets, checks and year-end. Read only."
 }
